@@ -9,10 +9,10 @@ The goal is to make MPL easier to learn, easier to maintain, and easier to use f
 ## Project Goals
 
 - Document Mystic Programming Language syntax
-- Provide working MPL examples
-- Explain common Mystic BBS scripting patterns
+- Explain common MPL concepts
 - Build a practical reference for new and returning MPL developers
 - Preserve useful MPL knowledge in a searchable format
+- Establish a consistent documentation and example format
 
 ## Documentation Sections
 
@@ -25,12 +25,18 @@ The goal is to make MPL easier to learn, easier to maintain, and easier to use f
 - [Menu Integration](Menu-Integration)
 - [File I/O](File-IO)
 - [User Data](User-Data)
-- [Examples](Examples)
+- [Documentation Standards](Documentation-Standards)
 - [Reference Index](Reference-Index)
+
+## Current Status
+
+This documentation is in early development.
+
+Initial work will focus on structure, terminology, page layout, and documentation standards before adding full examples.
 
 ## License
 
-This documentation and the included example code are MIT-licensed.
+This documentation is MIT-licensed.
 
 See the repository `LICENSE` file for details.
 
