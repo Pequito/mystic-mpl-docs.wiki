@@ -4,6 +4,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Documentation Standards](Documentation-Standards)
 - [Reference Index](Reference-Index)
 
 ## Language Reference
@@ -19,7 +20,3 @@
 - [Menu Integration](Menu-Integration)
 - [File I/O](File-IO)
 - [User Data](User-Data)
-
-## Examples
-
-- [Examples](Examples)
