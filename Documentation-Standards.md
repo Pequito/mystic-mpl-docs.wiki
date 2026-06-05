@@ -1,5 +1,3 @@
-# Documentation Standards
-
 This page defines the formatting standards for the Mystic Programming Language documentation project.
 
 The goal is to keep all pages consistent, readable, and easy to maintain.
