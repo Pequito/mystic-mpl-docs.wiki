@@ -1,31 +1,13 @@
-
-## `Reference Index`
-
-```markdown
 # Reference Index
 
 This page will become the main index for Mystic Programming Language reference material.
 
-## Language Reference
+## Purpose
 
-- [MPL Syntax](MPL-Syntax)
-- [Variables](Variables)
-- [Procedures](Procedures)
-- [Functions](Functions)
+The reference index will eventually provide quick lookup links for MPL syntax, functions, procedures, variables, and Mystic BBS integration topics.
 
-## Mystic BBS Usage
+## Current Status
 
-- [ANSI and Screen Output](ANSI-and-Screen-Output)
-- [Menu Integration](Menu-Integration)
-- [File I/O](File-IO)
-- [User Data](User-Data)
+This page is a placeholder.
 
-## Project Standards
-
-- [Documentation Standards](Documentation-Standards)
-
-## Documentation Status
-
-This page is a placeholder index.
-
-Additional reference links will be added as the documentation grows.
+Navigation is currently handled by the Wiki sidebar.
