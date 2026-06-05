@@ -4,12 +4,19 @@ Mystic Programming Language, or MPL, is used to create custom scripts and extens
 
 This page will cover the basic workflow for writing, compiling, and running MPL scripts.
 
-## Basic Workflow
+## Planned Topics
 
-A typical MPL workflow includes:
+- What MPL is used for
+- Required Mystic BBS components
+- MPL source files
+- Compiled MPL files
+- Where MPL scripts are stored
+- How MPL scripts are called from Mystic BBS
+- Basic development workflow
+- Common troubleshooting notes
 
-1. Create an MPL source file
-2. Write the script
-3. Compile the script
-4. Place the compiled output where Mystic BBS expects it
-5. Call the script from a Mystic menu or event
+## Documentation Status
+
+This page is a placeholder for the getting started guide.
+
+Example code will be added after the documentation and example formatting standards are finalized.
