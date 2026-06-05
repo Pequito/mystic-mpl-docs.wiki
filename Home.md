@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Pequito/mystic-mpl-docs/main/assets/wiki/mystic_programming_language_dashboard.png" alt="Mystic Programming Language Community Documentation" width="100%">
+</p>
+
 # Mystic Programming Language Documentation
 
 Welcome to the Mystic Programming Language documentation project.
