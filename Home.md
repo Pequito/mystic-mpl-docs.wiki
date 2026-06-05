@@ -14,25 +14,15 @@ The goal is to make MPL easier to learn, easier to maintain, and easier to use f
 - Preserve useful MPL knowledge in a searchable format
 - Establish a consistent documentation and example format
 
-## Documentation Sections
-
-- [Getting Started](Getting-Started)
-- [MPL Syntax](MPL-Syntax)
-- [Variables](Variables)
-- [Procedures](Procedures)
-- [Functions](Functions)
-- [ANSI and Screen Output](ANSI-and-Screen-Output)
-- [Menu Integration](Menu-Integration)
-- [File I/O](File-IO)
-- [User Data](User-Data)
-- [Documentation Standards](Documentation-Standards)
-- [Reference Index](Reference-Index)
-
 ## Current Status
 
 This documentation is in early development.
 
 Initial work will focus on structure, terminology, page layout, and documentation standards before adding full examples.
+
+## Navigation
+
+Use the sidebar to move between documentation sections.
 
 ## License
 
