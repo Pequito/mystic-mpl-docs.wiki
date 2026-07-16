@@ -1,5 +1,3 @@
-# MPL Syntax
-
 Mystic Programming Language, commonly called **MPL**, uses syntax derived primarily from Turbo Pascal. MPL modifies and extends that style for Mystic BBS scripting and its built-in procedures, functions, records, and runtime variables.
 
 This page introduces the fundamental syntax used when writing MPL source files.
