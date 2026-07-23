@@ -1,5 +1,3 @@
-# Data Types
-
 Data types define what kind of value a variable can store and which operations can be performed on that value.
 
 MPL follows a Pascal-like syntax, but the exact set of supported types, size limits, conversion behavior, and version-specific restrictions should be verified against the Mystic BBS release being used.
