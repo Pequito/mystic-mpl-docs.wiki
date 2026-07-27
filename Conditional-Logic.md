@@ -1,5 +1,3 @@
-# Conditional Logic
-
 Conditional logic allows an MPL program to make decisions and execute different statements based on whether an expression evaluates to `True` or `False`.
 
 This page covers:
