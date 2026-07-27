@@ -20,7 +20,6 @@
 - [Loops](Loops)
 - [Procedures](Procedures)
 - [Functions](Functions)
-- [[Conditional Logic and Loops|MPL-Conditional-Logic-and-Loops]]
 
 ## Mystic Integration
 
