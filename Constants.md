@@ -519,9 +519,3 @@ Still requiring compiler verification:
 - [Compiler Behavior](Compiler-Behavior)
 - [Version Compatibility](Version-Compatibility)
 - [Documentation Status](Documentation-Status)
-
-## References
-
-- [Mystic BBS Wiki: Mystic Programming Language](https://wiki.mysticbbs.com/doku.php?id=mpl)
-- [Mystic BBS Wiki: Mystic 1.06 Changes](https://wiki.mysticbbs.com/doku.php?id=whats_new_106)
-- [Mystic BBS Wiki: Mystic 1.10 Changes](https://wiki.mysticbbs.com/doku.php?id=whats_new_110)
