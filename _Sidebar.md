@@ -19,6 +19,7 @@
 - [Conditional Logic](Conditional-Logic)
 - [Loops](Loops)
 - [Arrays](Arrays)
+- [Records](Records)
 - [Procedures](Procedures)
 - [Functions](Functions)
 
