@@ -20,6 +20,7 @@
 - [Loops](Loops)
 - [Arrays](Arrays)
 - [Records](Records)
+- [Strings](Strings)
 - [Procedures](Procedures)
 - [Functions](Functions)
 
