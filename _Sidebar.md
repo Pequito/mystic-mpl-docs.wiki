@@ -18,6 +18,7 @@
 - [Operators](Operators)
 - [Conditional Logic](Conditional-Logic)
 - [Loops](Loops)
+- [Arrays](Arrays)
 - [Procedures](Procedures)
 - [Functions](Functions)
 
