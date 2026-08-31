@@ -39,6 +39,8 @@
 
 - [Examples](Examples)
 - [Common Patterns](Common-Patterns)
+- [Compiler Errors](Compiler-Errors)
+- [Compiler Behavior](Compiler-Behavior)
 - [Troubleshooting](Troubleshooting)
 - [Known Limitations](Known-Limitations)
 - [Version Compatibility](Version-Compatibility)
