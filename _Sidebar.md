@@ -21,6 +21,7 @@
 - [Arrays](Arrays)
 - [Records](Records)
 - [Strings](Strings)
+- [Include Files & Compiler Directives](Include-Files)
 - [Procedures](Procedures)
 - [Functions](Functions)
 
